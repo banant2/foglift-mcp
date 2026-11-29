@@ -4,6 +4,10 @@ MCP server for [Foglift](https://foglift.io) — scan websites for SEO, GEO, and
 
 Foglift helps you understand how AI models (ChatGPT, Claude, Perplexity, Gemini) see your website. This MCP server exposes 13 tools that let AI assistants scan your site, monitor your AI visibility, track brand sentiment, and more.
 
+## Hosted connector (no install)
+
+Foglift also runs a hosted MCP server at `https://mcp.foglift.io/api/mcp` with OAuth sign-in. It works with Claude, ChatGPT and other clients that support remote MCP servers. Setup steps for each client are in the [Foglift MCP docs](https://foglift.io/integrations/mcp).
+
 ## Quick Start
 
 ### Install via npm
@@ -210,6 +214,12 @@ FOGLIFT_API_KEY=sk_fog_... node dist/index.js
 # Run locally (HTTP)
 FOGLIFT_API_KEY=sk_fog_... node dist/index.js --transport http --port 3001
 ```
+
+## Links
+
+- [MCP setup guide](https://foglift.io/integrations/mcp)
+- [Developer docs and API](https://foglift.io/developers)
+- [Pricing](https://foglift.io/pricing)
 
 ## License
 
